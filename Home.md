@@ -1,0 +1,23 @@
+# MyPronounBot
+
+**MyPronounBot** allows a user to set their pronouns (attached to the user's nickname).
+
+## Prerequisites
+
+ * Python 3.5+
+ * discord.py 1.4.1+
+ * python-dotenv 0.14.0+
+
+## Summary
+
+MyPronounBot is very simple to use. It has two commands:
+
+`!mypronoun help` - Prints the help message that explains how to set pronouns and the bot Discord server link
+
+`!mypronoun is [pronoun]` - Changes the nickname of the user to add their pronouns in parentheses to the end
+
+It uses a hard-coded list of pronouns to verify that the user is not entering nonsense. Requests for additions to the list can be made at the bot Discord server.
+
+A *.env* file with the necessary Discord bot configuration should be placed in the directory from which the bot is invoked.
+
+This manual assumes you have access to the MyPronounBot app configuration and the appropriate privileges on a Discord server, or that you know how to configure your own. If you do not know how to set this up, consult Discord's [Developer docs](https://discord.com/developers/docs/intro).
