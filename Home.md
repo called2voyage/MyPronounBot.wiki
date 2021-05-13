@@ -4,7 +4,7 @@
 
 ## Prerequisites
 
- * Python 3.5+
+ * Python 3.9+
  * discord.py 1.4.1+
  * python-dotenv 0.14.0+
  * reactionmenu 1.0.8
