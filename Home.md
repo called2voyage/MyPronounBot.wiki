@@ -7,14 +7,17 @@
  * Python 3.5+
  * discord.py 1.4.1+
  * python-dotenv 0.14.0+
+ * reactionmenu 1.0.8
 
 ## Summary
 
-MyPronounBot is very simple to use. It has two commands:
+MyPronounBot is very simple to use. It has three commands:
 
 `!mypronoun help` - Prints the help message that explains how to set pronouns and the bot Discord server link
 
 `!mypronoun is [pronoun]` - Changes the nickname of the user to add their pronouns in parentheses to the end
+
+`!mypronoun list` - Displays a paginated list of the recognized pronouns
 
 It uses a hard-coded list of pronouns to verify that the user is not entering nonsense. Requests for additions to the list can be made at the bot Discord server.
 
