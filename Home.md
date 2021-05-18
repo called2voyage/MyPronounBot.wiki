@@ -7,7 +7,7 @@
  * Python 3.9+
  * discord.py 1.4.1+
  * python-dotenv 0.14.0+
- * reactionmenu 1.0.8
+ * reactionmenu 1.0.9.dev
 
 ## Summary
 
