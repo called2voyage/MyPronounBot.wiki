@@ -11,13 +11,15 @@
 
 ## Summary
 
-MyPronounBot is very simple to use. It has three commands:
+MyPronounBot is very simple to use. It has four commands:
 
 `!mypronoun help` - Prints the help message that explains how to set pronouns and the bot Discord server link
 
-`!mypronoun is [pronoun]` - Changes the nickname of the user to add their pronouns in parentheses to the end
+`!mypronoun is [pronoun]` - Changes the nickname of the user to add their pronouns in parentheses to the end; multiple pronouns can be added, separated by spaces
 
 `!mypronoun list` - Displays a paginated list of the recognized pronouns
+
+`!mypronoun howto [pronoun]` - Displays an example sentence using the pronoun as usage guidance
 
 It uses a hard-coded list of pronouns to verify that the user is not entering nonsense. Requests for additions to the list can be made at the bot Discord server.
 
