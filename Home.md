@@ -26,3 +26,7 @@ It uses a hard-coded list of pronouns to verify that the user is not entering no
 A *.env* file with the necessary Discord bot configuration should be placed in the directory from which the bot is invoked.
 
 This manual assumes you have access to the MyPronounBot app configuration and the appropriate privileges on a Discord server, or that you know how to configure your own. If you do not know how to set this up, consult Discord's [Developer docs](https://discord.com/developers/docs/intro).
+
+## Server Configuration
+
+In order for MyPronounBot to manage user pronouns, its role must be placed above all user roles on the Role list in the Server Settings. Please note that MyPronounBot cannot set the Server Owner's pronouns due to the way Discord nickname permissions work with Server Owners.
