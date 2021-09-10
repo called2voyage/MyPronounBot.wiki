@@ -29,4 +29,4 @@ This manual assumes you have access to the MyPronounBot app configuration and th
 
 ## Server Configuration
 
-In order for MyPronounBot to manage user pronouns, its role must be placed above all user roles on the Role list in the Server Settings. Please note that MyPronounBot cannot set the Server Owner's pronouns due to the way Discord nickname permissions work with Server Owners.
+In order for MyPronounBot to manage user pronouns, its role must be placed above all user roles on the Role list in the Server Settings. Please note that MyPronounBot cannot set the Server Owner's pronouns due to the way Discord nickname permissions work with Server Owners. However, it will return the /nick command to change your pronouns, so you just have to copy-paste into the message box.
